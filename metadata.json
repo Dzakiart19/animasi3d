@@ -1,0 +1,6 @@
+{
+  "name": "Animation Skills Studio",
+  "description": "Ready-to-use interactive studio for all 11 Claude animation skills: live 9:16 preview, visual spec editors, AI prompt generator, and MP4 rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
